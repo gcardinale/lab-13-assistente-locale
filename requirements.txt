@@ -1,0 +1,2 @@
+# Nessuna dipendenza esterna: solo la libreria standard di Python.
+# Richiede Ollama installato e in esecuzione (https://ollama.com).
